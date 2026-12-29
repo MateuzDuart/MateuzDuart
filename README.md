@@ -2,7 +2,8 @@
 
 **Desenvolvedor Full Stack**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateusduart/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)]
+[![E-mail](https://img.shields.io/badge/E--mail-333333?style=flat-square&logo=maildotru&logoColor=white)](mailto:contato@mateusduarte.site)(https://www.linkedin.com/in/mateusduart/)
 ![Location](https://img.shields.io/badge/Pernambuco-Brasil-333333?style=flat-square)
 
 ## Sobre mim
@@ -41,11 +42,13 @@ Tenho interesse especial em arquitetura de software, automação de processos e 
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-#### Banco de dados
+#### Banco de dados & cache
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![NoSQL](https://img.shields.io/badge/NoSQL-555555?style=flat-square)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 #### Infraestrutura & ferramentas
 
@@ -63,4 +66,5 @@ Tenho interesse especial em arquitetura de software, automação de processos e 
 
 ## Contato
 
-- LinkedIn: [linkedin.com/in/mateusduart](https://www.linkedin.com/in/mateusduart/)
+- **LinkedIn:** [linkedin.com/in/mateusduart](https://www.linkedin.com/in/mateusduart/)
+- **E-mail:** [contato@mateusduarte.site](mailto:contato@mateusduarte.site)
