@@ -2,8 +2,7 @@
 
 **Desenvolvedor Full Stack**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)]
-(https://www.linkedin.com/in/mateusduart/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateusduart/)
 [![E-mail](https://img.shields.io/badge/E--mail-333333?style=flat-square&logo=maildotru&logoColor=white)](mailto:contato@mateusduarte.site)
 ![Location](https://img.shields.io/badge/Pernambuco-Brasil-333333?style=flat-square)
 
